@@ -43,10 +43,14 @@ layered protection.
 
 ## Install
 
-Install from GitHub using a tagged release:
+```bash
+npm install @djpardis/stamp
+```
+
+You can also install a tagged release directly from GitHub:
 
 ```bash
-npm install github:djpardis/stamp#v0.1.0
+npm install github:djpardis/stamp#v0.1.1
 ```
 
 ## Server usage

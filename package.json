@@ -1,8 +1,11 @@
 {
   "name": "@djpardis/stamp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency invisible SHA-256 proof-of-work challenge for forms and APIs",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "repository": {
     "type": "git",
