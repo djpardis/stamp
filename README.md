@@ -43,14 +43,10 @@ layered protection.
 
 ## Install
 
-```bash
-npm install @djpardis/stamp
-```
-
-You can also install a tagged release directly from GitHub:
+Install a tagged release directly from GitHub over HTTPS (no registry login or SSH key required):
 
 ```bash
-npm install github:djpardis/stamp#v0.1.1
+npm install https://github.com/djpardis/stamp/archive/refs/tags/v0.1.1.tar.gz
 ```
 
 ## Server usage
