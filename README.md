@@ -3,6 +3,10 @@
 [![CI](https://github.com/djpardis/stamp/actions/workflows/ci.yml/badge.svg)](https://github.com/djpardis/stamp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+<p align="center">
+  <img src="assets/hero.jpg" alt="Dining corner with a wooden table, glassware, and a red and white geometric painting on the wall" width="560">
+</p>
+
 `stamp` is a zero-dependency SHA-256 proof-of-work challenge library for forms
 and public APIs. It runs on WebCrypto in browsers, Cloudflare Workers, Deno,
 Bun, and Node 22 or newer, with no visible widget, third-party script, or
